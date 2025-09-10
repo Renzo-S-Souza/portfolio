@@ -1,0 +1,20 @@
+body{
+    background-color: black;
+    color: white;
+}
+
+.imagem{
+    width: 40%;
+    height: 70%;
+}
+
+.texto{
+    width: 40%;
+    height: 70%;
+    margin-left: 50%;
+    margin-top: 200px;
+    background-color: white;
+    color: black;
+    padding: 10px;
+    border-radius: 15px;
+}
